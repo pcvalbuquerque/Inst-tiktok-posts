@@ -1,10 +1,47 @@
-{"slides":[
-{"title":"A Meta lançou no Brasil uma IA que","accent":"faz compras por você","sub":"O Muse chegou em 03/12. Veja o que ele já faz.","ghost":"IA"},
-{"stat":"03/12","title":"O agente pessoal da Meta chegou ao Brasil","body":"Não é só um chat. O Muse executa tarefas por você, em português."},
-{"stat":"Sozinho","title":"Abre o navegador, preenche e negocia","body":"Ele preenche formulários, negocia e continua trabalhando mesmo depois que você fecha o app."},
-{"stat":"Você aprova","title":"Antes de comprar, ele pergunta","body":"O Muse pede sua aprovação antes de finalizar uma compra ou mandar um e-mail."},
-{"stat":"+20","title":"marcas conectadas na estreia","body":"Entre elas Magalu, Shopee, Renner, Boticário, Natura, Rappi, Decolar, CVC, Localiza e Ticketmaster."},
-{"stat":"WhatsApp","title":"Onde ele funciona","body":"No iOS, no Android, no site muse.ai e no WhatsApp, para maiores de 18 anos. Os óculos com IA da Meta recebem o Muse nos próximos meses."},
-{"stat":"Grátis","title":"no uso do dia a dia","body":"A Meta diz que o uso comum é gratuito e que haverá planos pagos para quem usa muito. Os preços ainda não foram divulgados."},
-{"title":"Você deixaria uma IA","accent":"comprar por você?","cta":"Comenta aqui e manda pra quem faz tudo pelo WhatsApp","fonte":"Fonte: Meta Newsroom Brasil (03/12/2026)"}
-]}
+{
+"slides": [
+{
+"title": "A Meta lançou no Brasil uma IA que",
+"accent": "faz compras por você",
+"sub": "O Muse chegou em 03/12. Veja o que ele já faz.",
+"ghost": "IA"
+},
+{
+"stat": "03/12",
+"title": "O agente pessoal da Meta chegou ao Brasil",
+"body": "Não é só um chat. O Muse executa tarefas por você, em português."
+},
+{
+"stat": "Sozinho",
+"title": "Abre o navegador, preenche e negocia",
+"body": "Ele preenche formulários, negocia e continua trabalhando mesmo depois que você fecha o app."
+},
+{
+"stat": "Você aprova",
+"title": "Antes de comprar, ele pergunta",
+"body": "O Muse pede sua aprovação antes de finalizar uma compra ou mandar um e-mail."
+},
+{
+"stat": "+20",
+"title": "marcas conectadas na estreia",
+"body": "Entre elas Magalu, Shopee, Renner, Boticário, Natura, Rappi, Decolar, CVC, Localiza e Ticketmaster."
+},
+{
+"stat": "WhatsApp",
+"title": "Onde ele funciona",
+"body": "No iOS, no Android, no site muse.ai e no WhatsApp, para maiores de 18 anos. Os óculos com IA da Meta recebem o Muse nos próximos meses."
+},
+{
+"stat": "Grátis",
+"title": "no uso do dia a dia",
+"body": "A Meta diz que o uso comum é gratuito e que haverá planos pagos para quem usa muito. Os preços ainda não foram divulgados."
+},
+{
+"title": "Você deixaria uma IA",
+"accent": "comprar por você?",
+"cta": "Comenta aqui e manda pra quem faz tudo pelo WhatsApp",
+"fonte": "Fonte: Meta Newsroom Brasil (03/12/2026)"
+}
+],
+"tag": "IA · Meta"
+}

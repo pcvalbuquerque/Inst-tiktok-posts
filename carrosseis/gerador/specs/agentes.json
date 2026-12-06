@@ -1,11 +1,54 @@
-{"slides":[
-{"title":"6 tarefas que um agente de IA","accent":"já tira da sua equipe","sub":"Salve para mostrar para o seu time","ghost":"6"},
-{"stat":"01","title":"Triagem do atendimento","body":"Responde as dúvidas mais comuns no WhatsApp e passa para uma pessoa só o que precisa de gente."},
-{"stat":"02","title":"Agendamento","body":"Confere a agenda, oferece horários e confirma o compromisso sem ninguém precisar atender."},
-{"stat":"03","title":"Segunda via e cobrança","body":"Envia o boleto, lembra do vencimento e avisa quando o pagamento entra."},
-{"stat":"04","title":"Cadastro de pedidos","body":"Lê a mensagem do cliente e lança o pedido direto no sistema, sem digitar de novo."},
-{"stat":"05","title":"Orçamento parado","body":"Volta a falar com quem pediu orçamento e sumiu, no momento certo."},
-{"stat":"06","title":"Relatório da semana","body":"Junta os números e entrega o resumo pronto toda segunda de manhã."},
-{"stat":"R$ 10 mi","statsize":200,"title":"O mercado já está apostando","body":"A startup brasileira Khal captou R$ 10 milhões para agentes que atendem por telefone, WhatsApp, e-mail e chat.","ghost":"R$"},
-{"title":"Qual dessas tarefas","accent":"mais toma tempo aí?","cta":"Salva e manda pra quem cuida do atendimento. Comenta AGENTE que a Porto Labs te mostra como começar.","fonte":"Dado da Khal: Baguete (01/12/2026)"}
-]}
+{
+"slides": [
+{
+"title": "6 tarefas que um agente de IA",
+"accent": "já tira da sua equipe",
+"sub": "Salve para mostrar para o seu time",
+"ghost": "6"
+},
+{
+"stat": "01",
+"title": "Triagem do atendimento",
+"body": "Responde as dúvidas mais comuns no WhatsApp e passa para uma pessoa só o que precisa de gente."
+},
+{
+"stat": "02",
+"title": "Agendamento",
+"body": "Confere a agenda, oferece horários e confirma o compromisso sem ninguém precisar atender."
+},
+{
+"stat": "03",
+"title": "Segunda via e cobrança",
+"body": "Envia o boleto, lembra do vencimento e avisa quando o pagamento entra."
+},
+{
+"stat": "04",
+"title": "Cadastro de pedidos",
+"body": "Lê a mensagem do cliente e lança o pedido direto no sistema, sem digitar de novo."
+},
+{
+"stat": "05",
+"title": "Orçamento parado",
+"body": "Volta a falar com quem pediu orçamento e sumiu, no momento certo."
+},
+{
+"stat": "06",
+"title": "Relatório da semana",
+"body": "Junta os números e entrega o resumo pronto toda segunda de manhã."
+},
+{
+"stat": "R$ 10 mi",
+"statsize": 200,
+"title": "O mercado já está apostando",
+"body": "A startup brasileira Khal captou R$ 10 milhões para agentes que atendem por telefone, WhatsApp, e-mail e chat.",
+"ghost": "R$"
+},
+{
+"title": "Qual dessas tarefas",
+"accent": "mais toma tempo aí?",
+"cta": "Salva e manda pra quem cuida do atendimento. Comenta AGENTE que a Porto Labs te mostra como começar.",
+"fonte": "Dado da Khal: Baguete (01/12/2026)"
+}
+],
+"tag": "Para salvar"
+}

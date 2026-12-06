@@ -1,10 +1,47 @@
-{"slides":[
-{"title":"Quase metade de quem usa IA no trabalho","accent":"não conta tudo pro chefe","sub":"O que uma pesquisa com 2.400 brasileiros revelou","ghost":"47%"},
-{"stat":"53%","title":"usam IA várias vezes por semana","body":"A pesquisa IA na Vida Real, da Talk com apoio do inovabra, ouviu 2.400 pessoas entre agosto e outubro de 2026."},
-{"stat":"72%","title":"começaram há um ano ou menos","body":"A IA virou hábito muito rápido: a maioria dos usuários é recente."},
-{"stat":"84%","title":"já usaram IA para pesquisar uma compra","body":"A IA já entrou na decisão de compra dos brasileiros."},
-{"stat":"86%","title":"usam ferramentas que a empresa não fornece","body":"Entre os 56% que usam IA no trabalho, quase todos recorrem a ferramentas por conta própria."},
-{"stat":"47%","title":"dizem que o chefe não sabe, ou sabe só em parte","body":"Esse uso sem regra tem nome: shadow AI, ou IA nas sombras."},
-{"stat":"79%","title":"têm medo de fake news e deepfakes","body":"A privacidade vem logo atrás, citada por 76% dos entrevistados."},
-{"title":"Você usa IA no trabalho","accent":"com ou sem o chefe saber?","cta":"Comenta aqui e manda pro colega que usa IA escondido","fonte":"Fonte: Forbes Brasil (01/12/2026), pesquisa IA na Vida Real (Talk, com apoio do inovabra)"}
-]}
+{
+"slides": [
+{
+"title": "Quase metade de quem usa IA no trabalho",
+"accent": "não conta tudo pro chefe",
+"sub": "O que uma pesquisa com 2.400 brasileiros revelou",
+"ghost": "47%"
+},
+{
+"stat": "53%",
+"title": "usam IA várias vezes por semana",
+"body": "A pesquisa IA na Vida Real, da Talk com apoio do inovabra, ouviu 2.400 pessoas entre agosto e outubro de 2026."
+},
+{
+"stat": "72%",
+"title": "começaram há um ano ou menos",
+"body": "A IA virou hábito muito rápido: a maioria dos usuários é recente."
+},
+{
+"stat": "84%",
+"title": "já usaram IA para pesquisar uma compra",
+"body": "A IA já entrou na decisão de compra dos brasileiros."
+},
+{
+"stat": "86%",
+"title": "usam ferramentas que a empresa não fornece",
+"body": "Entre os 56% que usam IA no trabalho, quase todos recorrem a ferramentas por conta própria."
+},
+{
+"stat": "47%",
+"title": "dizem que o chefe não sabe, ou sabe só em parte",
+"body": "Esse uso sem regra tem nome: shadow AI, ou IA nas sombras."
+},
+{
+"stat": "79%",
+"title": "têm medo de fake news e deepfakes",
+"body": "A privacidade vem logo atrás, citada por 76% dos entrevistados."
+},
+{
+"title": "Você usa IA no trabalho",
+"accent": "com ou sem o chefe saber?",
+"cta": "Comenta aqui e manda pro colega que usa IA escondido",
+"fonte": "Fonte: Forbes Brasil (01/12/2026), pesquisa IA na Vida Real (Talk, com apoio do inovabra)"
+}
+],
+"tag": "Pesquisa · IA no Brasil"
+}

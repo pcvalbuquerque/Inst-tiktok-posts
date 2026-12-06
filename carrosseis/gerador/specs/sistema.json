@@ -1,11 +1,52 @@
-{"slides":[
-{"title":"7 perguntas antes de contratar","accent":"um sistema ou aplicativo","sub":"Salve antes de pedir o próximo orçamento","ghost":"7"},
-{"stat":"01","title":"Qual problema ele resolve?","body":"Se a resposta não cabe em uma frase, o projeto ainda não está claro."},
-{"stat":"02","title":"Quem vai usar no dia a dia?","body":"Sistema que a equipe não usa é dinheiro parado. Envolva quem vai usar desde o começo."},
-{"stat":"03","title":"Ele conversa com o que você já usa?","body":"Planilha, ERP, WhatsApp, emissor de nota: integrar evita digitar a mesma coisa duas vezes."},
-{"stat":"04","title":"De quem é o código?","body":"Pergunte se o código e os dados ficam com a sua empresa se o contrato acabar."},
-{"stat":"05","title":"Como funciona o suporte?","body":"Quem atende, em quanto tempo e por qual canal quando algo parar."},
-{"stat":"06","title":"Quanto custa manter por mês?","body":"Servidor, licenças e atualizações entram na conta, não só o valor do desenvolvimento."},
-{"stat":"07","title":"Como vou medir o resultado?","body":"Defina antes: horas economizadas, vendas, erros a menos. Sem número, não dá para saber se valeu."},
-{"title":"Qual dessas perguntas","accent":"você nunca tinha feito?","cta":"Salva e manda pro seu sócio. Comenta SISTEMA que a Porto Labs te ajuda a responder.","fonte":"Conteúdo Porto Labs Soluções Digitais"}
-]}
+{
+"slides": [
+{
+"title": "7 perguntas antes de contratar",
+"accent": "um sistema ou aplicativo",
+"sub": "Salve antes de pedir o próximo orçamento",
+"ghost": "7"
+},
+{
+"stat": "01",
+"title": "Qual problema ele resolve?",
+"body": "Se a resposta não cabe em uma frase, o projeto ainda não está claro."
+},
+{
+"stat": "02",
+"title": "Quem vai usar no dia a dia?",
+"body": "Sistema que a equipe não usa é dinheiro parado. Envolva quem vai usar desde o começo."
+},
+{
+"stat": "03",
+"title": "Ele conversa com o que você já usa?",
+"body": "Planilha, ERP, WhatsApp, emissor de nota: integrar evita digitar a mesma coisa duas vezes."
+},
+{
+"stat": "04",
+"title": "De quem é o código?",
+"body": "Pergunte se o código e os dados ficam com a sua empresa se o contrato acabar."
+},
+{
+"stat": "05",
+"title": "Como funciona o suporte?",
+"body": "Quem atende, em quanto tempo e por qual canal quando algo parar."
+},
+{
+"stat": "06",
+"title": "Quanto custa manter por mês?",
+"body": "Servidor, licenças e atualizações entram na conta, não só o valor do desenvolvimento."
+},
+{
+"stat": "07",
+"title": "Como vou medir o resultado?",
+"body": "Defina antes: horas economizadas, vendas, erros a menos. Sem número, não dá para saber se valeu."
+},
+{
+"title": "Qual dessas perguntas",
+"accent": "você nunca tinha feito?",
+"cta": "Salva e manda pro seu sócio. Comenta SISTEMA que a Porto Labs te ajuda a responder.",
+"fonte": "Conteúdo Porto Labs Soluções Digitais"
+}
+],
+"tag": "Para salvar"
+}
