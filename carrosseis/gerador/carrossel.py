@@ -87,83 +87,100 @@ def ghost(img, text, xy, size, color=(255, 255, 255), alpha=14):
     img.paste(lay, (0, 0), lay)
 
 
+def dots(img, i, n):
+    d = ImageDraw.Draw(img); gap = 26; x0 = W / 2 - (n - 1) * gap / 2
+    for k in range(n):
+        x = x0 + k * gap; r = 7 if k == i - 1 else 5
+        d.ellipse((x - r, H - 72 - r, x + r, H - 72 + r), fill=ORANGE if k == i - 1 else (70, 64, 60))
+
+
+TOP, BOT = 170, 1230
+
+
 def cover(s, n, seed):
     img = background(seed, (0.85, 0.15), (0.05, 0.75)); d = ImageDraw.Draw(img)
     logo(img)
     x, maxw = 72, W - 144
     white, orange = s['title'], s['accent']
-    # choose size so both parts fit in ~6 lines
-    size = 94
+    fs = font(REG, 42)
+    size = 132
     while True:
-        f = font(XB, size)
+        f = font(XB, size); lh = int(size * 1.1)
         lw, lo = wrap(d, white, f, maxw), wrap(d, orange, f, maxw)
-        if len(lw) + len(lo) <= 7 or size <= 70: break
+        sub = wrap(d, s.get('sub', ''), fs, maxw)
+        h = 50 + (len(lw) + len(lo)) * lh + 40 + len(sub) * 58
+        if h <= 900 or size <= 70: break
         size -= 4
-    lh = int(size * 1.12)
-    total = (len(lw) + len(lo)) * lh
-    y = 1090 - total
-    bar(d, x, y - 40, 120)
+    y = TOP + (BOT - TOP - h) * 0.55
+    bar(d, x, y, 120); y += 50
     for t in lw: d.text((x, y), t, font=f, fill=WHITE); y += lh
     for t in lo: d.text((x, y), t, font=f, fill=ORANGE); y += lh
-    fs = font(REG, 36)
-    for t in wrap(d, s.get('sub', ''), fs, maxw): d.text((x, y + 34), t, font=fs, fill=(220, 214, 208)); y += 50
-    fa = font(SEMI, 28)
-    d.text((W - 72 - d.textlength('ARRASTE  →', font=fa), H - 100), 'ARRASTE  →', font=fa, fill=WHITE)
+    y += 40
+    for t in sub: d.text((x, y), t, font=fs, fill=(220, 214, 208)); y += 58
+    fa = font(SEMI, 30)
+    d.text((W - 72 - d.textlength('ARRASTE  →', font=fa), H - 96), 'ARRASTE  →', font=fa, fill=WHITE)
     return img
+
+
+def layout_content(d, s, k, maxw):
+    stat = s.get('stat', '')
+    fstat = fit_font(d, stat, XB, int(s.get('statsize', 230) * 1.12 * k), maxw, 1, 90) if stat else None
+    ft = fit_font(d, s['title'], BOLD, int(72 * k), maxw, 3, 44)
+    fb = font(REG, int(44 * k))
+    sl = wrap(d, stat, fstat, maxw) if stat else []
+    tl = wrap(d, s['title'], ft, maxw)
+    bl = wrap(d, s.get('body', ''), fb, maxw) if s.get('body') else []
+    sh = int(fstat.size * 1.02) if stat else 0
+    tlh, blh = int(ft.size * 1.16), int(fb.size * 1.45)
+    gap = int(fstat.size * 0.16) + 30 if stat else 0
+    h = (74 if TAG else 0) + len(sl) * sh + gap + 46 + len(tl) * tlh + (34 + len(bl) * blh if bl else 0)
+    return fstat, ft, fb, sl, tl, bl, sh, tlh, blh, gap, h
 
 
 def content(s, i, n, seed):
     gx = [(0.9, 0.2), (0.15, 0.2), (0.8, 0.55), (0.2, 0.45)][i % 4]
     img = background(seed, gx, (1 - gx[0], 0.95)); d = ImageDraw.Draw(img)
-    logo(img); counter(img, i, n)
+    logo(img); counter(img, i, n); dots(img, i, n)
     x, maxw = 72, W - 144
-    g = s.get('ghost', '' if s.get('stat', '').isdigit() else f'{i:02d}')
-    fg = font(BLACK, 400); gw = d.textlength(g, font=fg)
-
-    # list mode
-    stat = s.get('stat', '')
-    fstat = fit_font(d, stat, XB, int(s.get('statsize', 230) * 0.85), maxw, 2, 80) if stat else None
-    ft = fit_font(d, s['title'], BOLD, 54, maxw, 3, 42)
-    fb = font(REG, 34)
-    body_lines = wrap(d, s.get('body', ''), fb, maxw) if s.get('body') else []
-    tl = wrap(d, s['title'], ft, maxw)
-    sl = wrap(d, stat, fstat, maxw) if stat else []
-    sh = int(fstat.size * 1.0) if stat else 0
-    h = len(sl) * sh + 40 + 30 + len(tl) * int(ft.size * 1.15) + (36 + len(body_lines) * 52 if body_lines else 0)
-    y = max(300, 1210 - h)
+    k = 1.15
+    while True:
+        L = layout_content(d, s, k, maxw)
+        if L[-1] <= 960 or k <= 0.75: break
+        k -= 0.03
+    fstat, ft, fb, sl, tl, bl, sh, tlh, blh, gap, h = L
+    y = TOP + (BOT - TOP - h) * 0.5
     if TAG:
-        ftag = font(SEMI, 24); tw = d.textlength(TAG, font=ftag) + len(TAG) * 3
-        d.rounded_rectangle((x, y - 78, x + tw + 36, y - 30), 24, fill=(40, 24, 16), outline=(120, 60, 24), width=2)
-        d.text((x + 18, y - 68), TAG, font=ftag, fill=(255, 170, 110), spacing=0)
-    for t in sl:
-        d.text((x - 4, y), t, font=fstat, fill=ORANGE); y += sh
-    y += (int(fstat.size * 0.16) + 26 if stat else 0); bar(d, x, y); y += 40
-    for t in tl: d.text((x, y), t, font=ft, fill=WHITE); y += int(ft.size * 1.15)
-    if body_lines:
-        y += 30
-        for t in body_lines: d.text((x, y), t, font=fb, fill=GRAY); y += 50
+        ftag = font(SEMI, 27); tw = d.textlength(TAG, font=ftag)
+        d.rounded_rectangle((x, y, x + tw + 40, y + 52), 26, fill=(40, 24, 16), outline=(120, 60, 24), width=2)
+        d.text((x + 20, y + 10), TAG, font=ftag, fill=(255, 170, 110)); y += 74
+    for t in sl: d.text((x - 4, y), t, font=fstat, fill=ORANGE); y += sh
+    y += gap; bar(d, x, y); y += 46
+    for t in tl: d.text((x, y), t, font=ft, fill=WHITE); y += tlh
+    if bl:
+        y += 34
+        for t in bl: d.text((x, y), t, font=fb, fill=GRAY); y += blh
     return img
 
 
 def final(s, n, seed):
     img = background(seed, (0.5, 0.35), (0.5, 1.1)); d = ImageDraw.Draw(img)
-    w = 560; l = LOGO.resize((w, int(LOGO.height * w / LOGO.width)), Image.LANCZOS)
-    img.paste(l, ((W - w) // 2, 260), l)
-    maxw = W - 180
-    f = font(BOLD, 64)
+    maxw = W - 160
+    f = font(BOLD, 80); fc = font(REG, 42); ff = font(REG, 26)
     lw, lo = wrap(d, s['title'], f, maxw), wrap(d, s['accent'], f, maxw)
-    y = 560
+    cl = wrap(d, s['cta'], fc, maxw)
+    w = 640; l = LOGO.resize((w, int(LOGO.height * w / LOGO.width)), Image.LANCZOS)
+    h = l.height + 110 + (len(lw) + len(lo)) * 96 + 50 + 70 + len(cl) * 60
+    y = TOP + (BOT - 60 - TOP - h) * 0.5
+    img.paste(l, ((W - w) // 2, int(y)), l); y += l.height + 110
     for t, c in [(t, WHITE) for t in lw] + [(t, ORANGE) for t in lo]:
-        d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=c); y += 84
-    y += 40; d.rounded_rectangle((W / 2 - 32, y, W / 2 + 32, y + 6), 3, fill=ORANGE); y += 60
-    fc = font(REG, 36)
-    for t in wrap(d, s['cta'], fc, maxw):
-        d.text(((W - d.textlength(t, font=fc)) / 2, y), t, font=fc, fill=(225, 220, 214)); y += 54
-    ff = font(REG, 24)
+        d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=c); y += 96
+    y += 50; d.rounded_rectangle((W / 2 - 36, y, W / 2 + 36, y + 7), 3, fill=ORANGE); y += 70
+    for t in cl:
+        d.text(((W - d.textlength(t, font=fc)) / 2, y), t, font=fc, fill=(225, 220, 214)); y += 60
     lines = wrap(d, s.get('fonte', ''), ff, maxw)
-    yy = H - 70 - len(lines) * 32
+    yy = H - 64 - len(lines) * 34
     for t in lines:
-        d.text(((W - d.textlength(t, font=ff)) / 2, yy), t, font=ff, fill=DIM); yy += 32
+        d.text(((W - d.textlength(t, font=ff)) / 2, yy), t, font=ff, fill=DIM); yy += 34
     return img
 
 
